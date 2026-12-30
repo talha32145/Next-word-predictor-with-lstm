@@ -1,5 +1,5 @@
 streamlit
-numpy
+numpy==1.26.4
 tensorflow==2.15.0
-keras
+keras==2.15.0
 pickle-mixin
